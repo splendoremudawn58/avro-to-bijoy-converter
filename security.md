@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/PWFTXaBExIPP5XcNU">
+<a href="https://share.google/oTe5vM5gNnLUMfsEF">
   <img src="https://img.shields.io/badge/🚀_TRY_CONVERTER-006D77?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=004F57" alt="Try Converter" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/PWFTXaBExIPP5XcNU">
+<a href="https://share.google/oTe5vM5gNnLUMfsEF">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_APP-83C5BE?style=for-the-badge&logo=download&logoColor=black&labelColor=5A948D" alt="Download App" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/PWFTXaBExIPP5XcNU">
+<a href="https://share.google/oTe5vM5gNnLUMfsEF">
   <img src="https://img.shields.io/badge/📚_DOCS-E29578?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=B06C4F" alt="Docs" height="45"/>
 </a>
 
@@ -152,13 +152,13 @@ Found a character that doesn't convert correctly? Want to add a new mapping?
 
 <div align="center">
 
-<a href="https://share.google/PWFTXaBExIPP5XcNU">
+<a href="https://share.google/oTe5vM5gNnLUMfsEF">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/PWFTXaBExIPP5XcNU">
+<a href="https://share.google/oTe5vM5gNnLUMfsEF">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-006D77?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/PWFTXaBExIPP5XcNU">
+<a href="https://share.google/oTe5vM5gNnLUMfsEF">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-E29578?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
